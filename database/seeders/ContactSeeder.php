@@ -9,6 +9,27 @@ class ContactSeeder extends Seeder
 {
     public function run()
     {
-        Contact::factory()->count(10)->create();
+        $contacts = [
+            [
+                'name' => 'Valerie Basco',
+                'email' => 'iamvalerieagno655@gmailcom',
+                'phone' => '09123456789',
+            ],
+            [
+                'name' => 'Valerie Basco',
+                'email' => 'iamvalerieagno655@gmailcom',
+                'phone' => '09123456789',
+            ],
+            [
+                'name' => 'Valerie Basco',
+                'email' => 'iamvalerieagno655@gmailcom',
+                'phone' => '09123456789',
+            ],
+
+        ];
+
+        foreach ($contacts as $contact) {
+            DB::table('contacts')->insert($contact);
+        }
     }
 }

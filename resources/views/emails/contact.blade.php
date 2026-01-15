@@ -1,11 +1,11 @@
 @component('mail::message')
 # New message from {{ $contact->name }}
 
-**Email:** {{ $contact->email }}
+**Email to:** {{ $contact->email }}
 
 **Message:**
 {{ $contact->message }}
 
-Regards,
+Best Regards,
 {{ config('app.name') }}
 @endcomponent

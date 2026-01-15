@@ -237,7 +237,7 @@
     <section id="home" class="text-center">
         <h1 class="display-4">Welcome to Panawagan Alang Kay…</h1>
         <p>Share your untold stories here....</p>
-        <p class="lead text-muted" style="color: #ffffff;">A platform for sharing your voice and stories with the community.</p>
+        <p>A platform for sharing your voice and stories.</p>
     </section>
 
     <!-- STORIES -->
@@ -249,22 +249,22 @@
         <div class="row g-4" id="storiesContainer">
             <div class="col-md-6 col-lg-4">
                 <div class="story-card">
-                    <h5>Community Hero</h5>
-                    <p>Learn how local heroes are making a difference in our community.</p>
+                    <h5>The Unforgiven</h5>
+                    <p>We endure things for the sake of friendship but little do they know, that endurance already mixed up with anger.</p>
                 </div>
             </div>
 
             <div class="col-md-6 col-lg-4">
                 <div class="story-card">
-                    <h5>Youth Voices</h5>
-                    <p>Highlighting the inspiring stories of young changemakers.</p>
+                    <h5>!Favorite Child</h5>
+                    <p>Being the blacksheep of the family has never been easy. Take all the blame or receive a punishment.</p>
                 </div>
             </div>
 
             <div class="col-md-6 col-lg-4">
                 <div class="story-card">
-                    <h5>Daily Life</h5>
-                    <p>Sharing everyday stories that matter to the community.</p>
+                    <h5>Psychopath</h5>
+                    <p>I am different. I am unique. I am a psychopath.</p>
                 </div>
             </div>
         </div>
@@ -299,7 +299,7 @@
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label fw-semibold">Email From:</label>
+                            <label class="form-label fw-semibold">Email To:</label>
                             <input name="email" id="contactEmail" type="email" class="form-control" value="{{ old('email') }}" required placeholder="your.email@example.com" autocomplete="email" />
                             <div class="invalid-feedback d-block" data-error-for="email" style="display:none"></div>
                             @error('email')<div class="text-danger small">{{ $message }}</div>@enderror
@@ -424,7 +424,7 @@ navLinks.forEach(link => {
 });
 
 /* -------------------------
-   Character counter for textarea
+Character counter for textarea
    ------------------------- */
 const messageTextarea = document.getElementById('contactMessage');
 const charCount = document.getElementById('charCount');
@@ -436,7 +436,7 @@ if (messageTextarea && charCount) {
 }
 
 /* -------------------------
-   Simple client-side validation feedback helpers
+Simple client-side validation feedback helpers
    ------------------------- */
 function clearErrors() {
     // hide global alert
@@ -482,7 +482,7 @@ function showFailure(message) {
 }
 
 /* -------------------------
-   AJAX form submission (prevents full page reload)
+AJAX form submission (prevents full page reload)
    ------------------------- */
 if (contactForm) {
     contactForm.addEventListener('submit', async function (e) {
@@ -568,7 +568,7 @@ if (contactForm) {
 }
 
 /* -------------------------
-   Simple client-side validation interactions
+Simple client-side validation interactions
    ------------------------- */
 ['contactName','contactEmail','contactMessage'].forEach(id => {
     const el = document.getElementById(id);

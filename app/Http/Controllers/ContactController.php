@@ -29,7 +29,8 @@ class ContactController extends Controller
         // Send email TO the configured MAIL_FROM_ADDRESS (like admin) — change if you want different recipient
         $recipient = config('mail.from.address') ?: env('MAIL_FROM_ADDRESS');
 
-        Mail::to($recipient)->send(new ContactMail($contact));
+        // Send email
+        Mail::to($data['email'])->send(new ContactMail($contact));
 
         return back()->with('status', 'Your message has been sent!');
     }
